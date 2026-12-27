@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<style>.l{animation:t 3s ease-in-out infinite;transform-box:fill-box;transform-origin:left}.h{animation:k .35s ease-in-out infinite alternate}@keyframes t{0%{transform:scaleX(.1)}60%,100%{transform:scaleX(1)}}@keyframes k{to{transform:translateY(-4px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="400" height="300" rx="24" fill="#12103a"/>
+<circle cx="115" cy="140" r="95" fill="#8b74ff" opacity=".18"/>
+<!-- chair, body, head -->
+<rect x="42" y="135" width="26" height="125" rx="13" fill="#2b2766"/>
+<path d="M62 250v-60q4-52 48-54t52 46l8 68z" fill="#8b74ff"/>
+<rect x="100" y="115" width="24" height="30" rx="10" fill="#e8ad84"/>
+<circle cx="118" cy="96" r="36" fill="#f3c09a"/>
+<path d="M81 101q-8-48 35-50 40-4 42 31-24 4-45-10-4 20-20 22l-2 20z" fill="#251a2e"/>
+<path d="M82 98a37 37 0 0 1 72-12" fill="none" stroke="#f5c76b" stroke-width="7"/>
+<rect x="84" y="88" width="15" height="28" rx="7" fill="#f5c76b"/>
+<circle cx="138" cy="97" r="3.5" fill="#251a2e"/><path d="M134 116q8 5 15-1" fill="none" stroke="#251a2e" stroke-width="3" stroke-linecap="round"/>
+<!-- arm and hand -->
+<path d="M108 165q10 55 45 58l42 2" fill="none" stroke="#6f59e0" stroke-width="26" stroke-linecap="round"/>
+<circle class="h" cx="204" cy="226" r="11" fill="#f3c09a"/>
+<!-- laptop -->
+<path d="M230 232l22-108q2-8 10-8h104q10 0 8 10l-20 106z" fill="#3a357f"/>
+<path d="M243 224l18-96h101l-18 96z" fill="#07071a"/>
+<g stroke-width="7" stroke-linecap="round">
+<path class="l" d="M270 145h50" stroke="#f5c76b"/><path class="l" d="M277 163h62" stroke="#8b74ff" style="animation-delay:.3s"/><path class="l" d="M273 181h38" stroke="#22d3ee" style="animation-delay:.6s"/><path class="l" d="M260 199h56" stroke="#34d399" style="animation-delay:.9s"/></g>
+<rect x="170" y="232" width="190" height="10" rx="5" fill="#cfcaff"/>
+<rect x="20" y="242" width="360" height="14" rx="7" fill="#d99a32"/>
+<path d="M50 256v30M350 256v30" stroke="#d99a32" stroke-width="10" stroke-linecap="round"/>
+<g fill="#ffe7ad" font-family="monospace" font-size="24" font-weight="bold"><text x="200" y="70">&lt;/&gt;</text><text x="320" y="85">{ }</text></g>
+</svg>
