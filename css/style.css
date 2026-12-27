@@ -234,3 +234,10 @@ background:linear-gradient(160deg,color-mix(in srgb,var(--bg2) 88%,transparent),
 .widgets.panel>.p-actions{border-top:1px solid var(--line);padding-top:18px}
 .widgets.panel .p-actions button{font:inherit;font-size:.82rem;cursor:pointer;overflow-wrap:normal}
 @media(max-width:400px){.widgets.panel{padding:16px}.widgets.panel .p-actions button{font-size:.68rem;padding:12px 2px}.p-actions{gap:6px}}
+
+/* mobile orbit: ring stays inside its own box */
+@media(max-width:980px){.hero .hero-3d{min-height:350px;margin-bottom:12px}
+.hero-3d::before{width:min(320px,84vw)}.hero-3d::after{width:min(250px,66vw)}}
+/* no layout shift: hero content is top-anchored, so the JS panel only grows downwards */
+@media(min-width:981px){.hero{align-items:start}.hero .hero-3d{margin-top:70px}}
+.widgets:not(.panel){display:none}

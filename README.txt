@@ -1,4 +1,4 @@
-پرتفولیوی علیرضا روغنی - نسخه V17
+پرتفولیوی علیرضا روغنی - نسخه V19
 
 آدرس تنظیم‌شده: https://alirezaroghani454-dot.github.io/Alireza-portfolio-website/
 تغییر آدرس: python set_domain.py https://your-domain.example/
@@ -9,3 +9,4 @@
 تم روشن و تاریک: دکمه خورشید/ماه؛ تصاویر انگلیسی نمونه‌کارها در assets/projects/en
 هدرهای امنیتی: فایل _headers فقط روی Netlify یا Cloudflare Pages اعمال می‌شود، نه GitHub Pages.
 ساعت کاری (وضعیت آنلاین): هر روز ۱۰ تا ۲۲ به وقت تهران، قابل تغییر در js/main.js
+تم پیش‌فرض: تاریک (کاربر می‌تواند روشن کند)

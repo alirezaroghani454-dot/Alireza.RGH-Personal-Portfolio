@@ -1,6 +1,6 @@
 # Netlify / Cloudflare Pages only. GitHub Pages ignores this file.
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-0q8XpjAWzprJxSy0pAfL94Vecc9yq0DPUPJm8nNZ1kk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-sd15nniCBXPoRaCaW4dpc6US6uiuzsi3atyw1WjmqS8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests; frame-ancestors 'none'
   Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
