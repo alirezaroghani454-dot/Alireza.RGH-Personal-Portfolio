@@ -241,3 +241,9 @@ background:linear-gradient(160deg,color-mix(in srgb,var(--bg2) 88%,transparent),
 /* no layout shift: hero content is top-anchored, so the JS panel only grows downwards */
 @media(min-width:981px){.hero{align-items:start}.hero .hero-3d{margin-top:70px}}
 .widgets:not(.panel){display:none}
+/* journey: the icon draws its own circle, so it is always centred */
+.timeline li::before,.timeline li:nth-child(even)::before{content:none}
+.timeline li .node,.timeline li:nth-child(even) .node{box-sizing:border-box;width:44px;height:44px;top:21px;padding:9px;border:2px solid var(--c);border-radius:50%;background:var(--bg);box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 14%,transparent)}
+.timeline li .node{inset-inline:auto -79px}
+.timeline li:nth-child(even) .node{inset-inline:-79px auto}
+@media(max-width:760px){.timeline li .node,.timeline li:nth-child(even) .node{inset-inline:-61px auto}}
