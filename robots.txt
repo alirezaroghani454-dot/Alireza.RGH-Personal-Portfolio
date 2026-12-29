@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alirezaroghani454-dot.github.io/Alireza-portfolio-website/sitemap.xml
+Sitemap: https://alirezaroghani454-dot.github.io/Alireza.RGH-Personal-Portfolio/sitemap.xml

@@ -1,6 +1,6 @@
-پرتفولیوی علیرضا روغنی - نسخه V18
+پرتفولیوی علیرضا روغنی - نسخه V23
 
-آدرس تنظیم‌شده: https://alirezaroghani454-dot.github.io/Alireza-portfolio-website/
+آدرس تنظیم‌شده: https://alirezaroghani454-dot.github.io/Alireza.RGH-Personal-Portfolio/
 تغییر آدرس: python set_domain.py https://your-domain.example/
 فرم تماس: واتساپ یا پیامک (کاربر باید خودش دکمه ارسال را بزند). بدون JavaScript لینک مستقیم نمایش داده می‌شود.
 کل پوشه‌ها (en، assets، css، js) را با هم آپلود کنید.
